@@ -8,8 +8,8 @@ IMAGE_DIR = Path("assets/project-images")
 WIDTH, HEIGHT = 1200, 360
 CARD_W, CARD_H = 340, 235
 GAP = 26
-FRAMES = 96
-DURATION = 85
+FRAMES = 240
+DURATION = 100
 
 projects = [
     ("SORABBYNGO OS",
