@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="570" viewBox="0 0 1200 570"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">Charles Odolo — Project Ecosystems</title>
+  <desc id="desc">An animated overview of five technology project ecosystems.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081426"/>
+      <stop offset="55%" stop-color="#101b32"/>
+      <stop offset="100%" stop-color="#090f20"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36d9ff"/>
+      <stop offset="50%" stop-color="#8b7bff"/>
+      <stop offset="100%" stop-color="#42f5bd"/>
+    </linearGradient>
+
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172943"/>
+      <stop offset="100%" stop-color="#101b30"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8ca9d0"
+            stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="570" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="570" rx="24" fill="url(#grid)"/>
+
+  <!-- Ambient animated details -->
+  <circle cx="1080" cy="65" r="3" fill="#43dfff">
+    <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="90" r="2" fill="#a58bff">
+    <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="115" cy="485" r="3" fill="#42f5bd">
+    <animate attributeName="opacity" values=".2;1;.2" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Header -->
+  <text x="600" y="65" text-anchor="middle"
+        fill="#f0f6ff" font-family="Arial, sans-serif"
+        font-size="27" font-weight="700" letter-spacing="4">
+    PROJECT ECOSYSTEMS
+  </text>
+
+  <text x="600" y="96" text-anchor="middle"
+        fill="#9aacc7" font-family="Arial, sans-serif"
+        font-size="13" letter-spacing="2">
+    EXPLORING IDEAS • ENGINEERING SYSTEMS • BUILDING THE FUTURE
+  </text>
+
+  <rect x="480" y="115" width="240" height="2" rx="1" fill="url(#accent)">
+    <animate attributeName="width" values="120;240;120" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="540;480;540" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Card 1: Sorabbyngo -->
+  <g transform="translate(35 155)">
+    <rect width="355" height="145" rx="15" fill="url(#card)"
+          stroke="#36d9ff" stroke-opacity=".45"/>
+    <rect x="0" y="0" width="4" height="145" rx="2" fill="#36d9ff"/>
+    <circle cx="30" cy="31" r="8" fill="#36d9ff">
+      <animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="38" fill="#eaf7ff" font-family="Arial"
+          font-size="21" font-weight="700">SORABBYNGO OS</text>
+    <text x="25" y="78" fill="#aebed5" font-family="Arial" font-size="14">
+      <tspan x="25" dy="0">Exploring a next-generation computing</tspan>
+      <tspan x="25" dy="22">ecosystem for intelligent, secure and</tspan>
+      <tspan x="25" dy="22">spatial computing.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 2: Novela -->
+  <g transform="translate(422 155)">
+    <rect width="355" height="145" rx="15" fill="url(#card)"
+          stroke="#42f5bd" stroke-opacity=".45"/>
+    <rect width="4" height="145" rx="2" fill="#42f5bd"/>
+    <circle cx="30" cy="31" r="8" fill="#42f5bd">
+      <animate attributeName="r" values="6;9;6" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="38" fill="#eaf7ff" font-family="Arial"
+          font-size="21" font-weight="700">NOVELA HEALTH</text>
+    <text x="25" y="78" fill="#aebed5" font-family="Arial" font-size="14">
+      <tspan x="25" dy="0">Building a digital health ecosystem</tspan>
+      <tspan x="25" dy="22">for connected care, health information</tspan>
+      <tspan x="25" dy="22">and better healthcare access.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 3: T13 -->
+  <g transform="translate(809 155)">
+    <rect width="355" height="145" rx="15" fill="url(#card)"
+          stroke="#a58bff" stroke-opacity=".5"/>
+    <rect width="4" height="145" rx="2" fill="#a58bff"/>
+    <circle cx="30" cy="31" r="8" fill="#a58bff">
+      <animate attributeName="r" values="6;9;6" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="38" fill="#eaf7ff" font-family="Arial"
+          font-size="21" font-weight="700">T13 SYSTEMS</text>
+    <text x="25" y="78" fill="#aebed5" font-family="Arial" font-size="14">
+      <tspan x="25" dy="0">Research and engineering in</tspan>
+      <tspan x="25" dy="22">cybersecurity, digital resilience</tspan>
+      <tspan x="25" dy="22">and intelligent systems.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 4: Language Compiler -->
+  <g transform="translate(228 335)">
+    <rect width="355" height="145" rx="15" fill="url(#card)"
+          stroke="#ffbd69" stroke-opacity=".5"/>
+    <rect width="4" height="145" rx="2" fill="#ffbd69"/>
+    <circle cx="30" cy="31" r="8" fill="#ffbd69">
+      <animate attributeName="r" values="6;9;6" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="38" fill="#eaf7ff" font-family="Arial"
+          font-size="21" font-weight="700">LANGUAGE COMPILER</text>
+    <text x="25" y="78" fill="#aebed5" font-family="Arial" font-size="14">
+      <tspan x="25" dy="0">Developing a modern programming</tspan>
+      <tspan x="25" dy="22">language and exploring its compiler</tspan>
+      <tspan x="25" dy="22">and developer ecosystem.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 5: Chameha -->
+  <g transform="translate(615 335)">
+    <rect width="355" height="145" rx="15" fill="url(#card)"
+          stroke="#ff79bd" stroke-opacity=".5"/>
+    <rect width="4" height="145" rx="2" fill="#ff79bd"/>
+    <circle cx="30" cy="31" r="8" fill="#ff79bd">
+      <animate attributeName="r" values="6;9;6" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="38" fill="#eaf7ff" font-family="Arial"
+          font-size="21" font-weight="700">CHAMEHA</text>
+    <text x="25" y="78" fill="#aebed5" font-family="Arial" font-size="14">
+      <tspan x="25" dy="0">Exploring conversational computing</tspan>
+      <tspan x="25" dy="22">and more natural ways for people</tspan>
+      <tspan x="25" dy="22">to interact with technology.</tspan>
+    </text>
+  </g>
+
+  <!-- Animated bottom signal -->
+  <path d="M80 525 H1120" stroke="#7186a8" stroke-opacity=".2"
+        stroke-width="1.5"/>
+  <path d="M80 525 H260" stroke="url(#accent)" stroke-width="2"
+        stroke-linecap="round" stroke-dasharray="55 1000">
+    <animate attributeName="stroke-dashoffset"
+             from="0" to="-1040" dur="7s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="600" y="550" text-anchor="middle"
+        fill="#7186a8" font-family="Arial" font-size="11"
+        letter-spacing="2">
+    INDEPENDENT PROJECTS • ONE CONTINUOUS JOURNEY
+  </text>
+</svg>

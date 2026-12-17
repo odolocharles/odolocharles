@@ -19,6 +19,10 @@
   <img src="https://img.shields.io/badge/CYBERSECURITY-294536?style=for-the-badge" />
 </p>
 
+## 🚀 Project Ecosystems
+
+![Animated Project Ecosystems](./assets/project-universe.svg)
+
 ---
 
 ## About Me
