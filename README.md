@@ -19,9 +19,6 @@
   <img src="https://img.shields.io/badge/CYBERSECURITY-294536?style=for-the-badge" />
 </p>
 
-## 🚀 Project Ecosystems
-
-![Animated Project Ecosystems](./assets/project-universe.svg)
 
 ---
 
@@ -156,8 +153,11 @@ My broader project work and explorations cover several areas:
 
 Projects are developed at different stages, from early experimentation and research to active implementation.
 
-## Engineering Philosophy
+## 🚀 Project Ecosystems
 
+![Animated Project Ecosystems](./assets/project-ecosystems.webp)
+
+## Engineering Philosophy
 I believe good engineering begins with understanding the problem and the system behind it.
 
 I value:
